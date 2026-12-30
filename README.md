@@ -25,4 +25,4 @@ Place the required CSV files in the notebook's working directory (or update the 
 The notebook imports pandas, NumPy, Matplotlib, Seaborn, SciPy, scikit-learn, and joblib. Install any missing libraries in Colab with `pip install`.
 
 ## Submission
-Upload this ZIP (and the required CSV files, if your mentor expects the complete runnable project) to your submission portal. Also create a public GitHub repository and add the notebook, README, and data files that you are permitted to share.
+Upload this ZIP file
